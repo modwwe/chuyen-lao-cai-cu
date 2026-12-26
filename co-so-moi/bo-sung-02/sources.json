@@ -1,0 +1,29 @@
+[
+  {
+    "id": "S22",
+    "name": "CLC Wolves - CLB bóng rổ Chuyên Lào Cai",
+    "page": "https://www.facebook.com/wolvesclc",
+    "post": "https://www.facebook.com/wolvesclc/posts/pfbid02y8TrAiJAasNBPJAwDF7TKwqFGsDmLignmQAqKgAM8BBzXGnrGmkpYTzRhdGLstXpl",
+    "date": "2026-10-03",
+    "notes": "Ảnh buổi chơi bóng rổ; đối chiếu khối cam-trắng, lam đứng và cầu thang ngoài trời. Địa chỉ trong phần giới thiệu CLB có thể là địa chỉ cũ, không dùng để xác định cơ sở.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S23",
+    "name": "CLC Multimedia",
+    "page": "https://www.facebook.com/CLCMultimedia",
+    "post": "https://www.facebook.com/CLCMultimedia/posts/pfbid0d2Y8pFeQk9nRRjjatCmBN9Fsjp2jXPpzVjfg5yL4iYD1CXHnkz2dcFZN8VxJWj7Cl",
+    "date": "2026-12-08",
+    "notes": "Bộ ảnh Club Fair 2026. Một số ảnh trong cùng bài đã xuất hiện ở nguồn LEAD; tập bổ sung chọn góc khác.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S24",
+    "name": "HALA CLC",
+    "page": "https://www.facebook.com/halaclc",
+    "post": "https://www.facebook.com/halaclc/posts/pfbid02PGksPn3hQrscWHdMTRWWPv2UvLgvUvMJb8hnGUav7djc3fZfif3Mh39zFQwpx9Xul",
+    "date": "2026-12-07",
+    "notes": "RECAP CLUB FAIR 2026; khu gian hàng và sân lát gạch. Ảnh bóng đá ngoài trường ở các bài khác không được mặc định là sân của trường.",
+    "retrieved_date": "2026-12-26"
+  }
+]
