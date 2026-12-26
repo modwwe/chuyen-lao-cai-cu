@@ -1,0 +1,142 @@
+[
+  {
+    "priority": "P0",
+    "route": "R01",
+    "location": "Cổng chính → sân nghi thức",
+    "capture": "Chụp chính diện, hai hông, mặt sau cổng; tiếp lối đi đến chân khối học",
+    "measure": "Bề rộng cổng, cao/dày cột, bề rộng lối, khoảng cách cổng–tòa",
+    "zone_id": "cong",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R02",
+    "location": "Mỗi khối nhà",
+    "capture": "Đi một vòng ngoài; mỗi mặt một ảnh toàn cảnh và các góc giao mặt; thêm góc từ trên cao nếu được phép",
+    "measure": "Dài/rộng dấu chân, cao độ sàn, nhịp cột, cao một tầng, dày mái",
+    "zone_id": "khoi-hoc",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R03",
+    "location": "Mỗi tầng có thể đi vào",
+    "capture": "Ảnh/sơ đồ phòng đánh số; ghi cửa đi, cửa sổ và chỗ đổi hướng; chụp khi trống người",
+    "measure": "Kích thước hành lang, phòng, cửa; liên hệ cầu thang/cầu nối",
+    "zone_id": "khoi-hoc",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R04",
+    "location": "Một lớp học đại diện",
+    "capture": "Bốn góc, bốn mặt tường, sàn, trần; ghi tên/số phòng và tầng",
+    "measure": "Dài/rộng/cao, kích thước bàn, cửa, bậu cửa và bảng",
+    "zone_id": "lop",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R05",
+    "location": "Cầu nối/thang trong và ngoài",
+    "capture": "Hai đầu cầu ở mỗi tầng; chân thang, chiếu nghỉ, đỉnh thang và lan can",
+    "measure": "Rộng cầu/thang, số bậc, cao và sâu bậc, cao lan can, cao độ hai đầu",
+    "zone_id": "cau",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R06",
+    "location": "Sân trong và đường đi",
+    "capture": "Chụp các giao lộ và chỗ thay đổi cao độ; nối thành tuyến liên tục",
+    "measure": "Đo một ô gạch thật, mặt đường, bậc sân; mốc khoảng cách giữa công trình",
+    "zone_id": "san",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R07",
+    "location": "Nhà thi đấu/bể bơi",
+    "capture": "Chụp bốn mặt ngoài; trong nhà nhìn từ các góc; xác nhận bể bơi có thực tế",
+    "measure": "Dài/rộng/cao không gian, cửa, khán đài và cao độ",
+    "zone_id": "nha-thi-dau",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R08",
+    "location": "KTX và khu chung",
+    "capture": "Một phòng ở trống, hai đầu hành lang, lối vào, khu ăn; không ghi người/đồ cá nhân",
+    "measure": "Sơ đồ tầng, phòng ở, giường/tủ, hành lang và cầu thang",
+    "zone_id": "ktx",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R09",
+    "location": "Đồi và kè",
+    "capture": "Chụp chân/đỉnh từng đoạn đổi cao; đánh dấu lối mòn và mép sân",
+    "measure": "Các điểm cao độ có mốc kiểm tra; vị trí kè và độ cao từng đoạn",
+    "zone_id": "dia-hinh",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P1",
+    "route": "R10",
+    "location": "Sân thể thao",
+    "capture": "Bốn góc sân; mặt khán đài, cột đèn và hàng rào",
+    "measure": "Đo thực tế sân và đường chạy; không mặc định đạt kích thước tiêu chuẩn",
+    "zone_id": "the-thao",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P1",
+    "route": "R11",
+    "location": "Thư viện/phòng họp/hội trường",
+    "capture": "Các góc phòng, cửa vào và mặt sau, một ảnh toàn cảnh khi không có sự kiện",
+    "measure": "Dài/rộng/cao, cửa, kích thước đồ vật và lối đi",
+    "zone_id": "thu-vien",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P1",
+    "route": "R12",
+    "location": "Căng tin/bếp ăn",
+    "capture": "Mặt ngoài, lối vào, không gian phục vụ và bàn ăn; ghi phạm vi được phép chụp",
+    "measure": "Kích thước phòng, quầy, bàn và cửa",
+    "zone_id": "an",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P1",
+    "route": "R13",
+    "location": "Vật liệu và chi tiết",
+    "capture": "Ảnh vuông góc, ánh sáng đều, có thước chuẩn; chụp sơn, gạch, lam, cửa, tay vịn, biển",
+    "measure": "Màu chỉ tham chiếu, kích thước thật và loại bề mặt",
+    "zone_id": "vat-lieu",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  },
+  {
+    "priority": "P0",
+    "route": "R14",
+    "location": "Hồ sơ bản vẽ",
+    "capture": "Tải qua tài khoản được phép hoặc nhận bản trường cung cấp",
+    "measure": "Mặt bằng/tầng, mặt đứng/cắt, cao độ, lần sửa đổi; đối chiếu hiện trạng",
+    "zone_id": "tong-the",
+    "status": "needed",
+    "instruction": "Đo/chụp khi được phép. Không tự suy ra kết quả chưa thu thập."
+  }
+]

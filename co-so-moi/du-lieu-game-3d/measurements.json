@@ -1,0 +1,270 @@
+{
+  "warning": "Tất cả các giá trị dưới đây được chép và kiểm tra hình trang PDF quy hoạch 2023. Không phải kích thước hoàn công. Chưa có dấu chân từng tòa, chiều cao tầng, cửa, bậc thang hay tọa độ khống chế đo đạc.",
+  "metrics": [
+    {
+      "key": "site_area",
+      "value": 137400,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 2,
+      "note": "Diện tích lập quy hoạch, không phải diện tích sàn",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GD1_land_area",
+      "value": 21542.5,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Diện tích lô đất hợp khối, không phải dấu chân hay tổng sàn",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GD1_max_height",
+      "value": 25,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Giới hạn quy hoạch, không phải chiều cao đã đo",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GD1_max_floors",
+      "value": 5,
+      "unit": "tầng",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Tối đa theo quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT1_land_area",
+      "value": 2578.69,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Lô đất KTX đội tuyển/công vụ/canteen",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT1_max_height",
+      "value": 15,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Giới hạn quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT1_max_floors",
+      "value": 3,
+      "unit": "tầng",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Giới hạn quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT2_land_area",
+      "value": 9043.36,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Lô đất nhà thi đấu/bể bơi theo quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT2_max_height",
+      "value": 25,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Giới hạn quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT2_max_floors",
+      "value": 2,
+      "unit": "tầng",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Giới hạn quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT3_land_area",
+      "value": 7803.21,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Lô đất KTX/bếp ăn",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT3_max_height",
+      "value": 25,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Giới hạn quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "GDPT3_max_floors",
+      "value": 5,
+      "unit": "tầng",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Tối đa; chú giải S01-02 lại ghi khối KTX/bếp 4 tầng",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "sports_land_area",
+      "value": 11454.82,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 4,
+      "note": "Toàn lô thể thao; không dùng làm diện tích sân bóng cụ thể",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "limited_green_area",
+      "value": 48829.49,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Tổng đất đồi cây xanh sử dụng hạn chế",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "roads_and_other_infrastructure_area",
+      "value": 20381.97,
+      "unit": "m2",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 5,
+      "note": "Diện tích nhóm đất giao thông/hạ tầng khác",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N1_carriageway_width",
+      "value": [
+        7.5,
+        10
+      ],
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Khoảng bề rộng mặt đường quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N1_sidewalk_each_side",
+      "value": [
+        1.5,
+        4.5
+      ],
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Mỗi bên; phải đối chiếu vị trí trên S01-04",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N1_formation_width",
+      "value": [
+        10.5,
+        16.5
+      ],
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Khoảng bề rộng nền đường quy hoạch",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N2_carriageway_width",
+      "value": [
+        6,
+        9
+      ],
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Khoảng bề rộng mặt đường",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N3_carriageway_width",
+      "value": 12,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Bề rộng mặt đường",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N3_sidewalk_each_side",
+      "value": 4.5,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Mỗi bên",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "N3_formation_width",
+      "value": 21,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Bề rộng nền đường",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "average_grading_elevation",
+      "value": 120.45,
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 6,
+      "note": "Cao độ san nền trung bình được nêu; chưa xác minh hệ cao độ, không san phẳng toàn bộ khu đất",
+      "is_as_built_measurement": false
+    },
+    {
+      "key": "retaining_wall_height_range",
+      "value": [
+        2,
+        5
+      ],
+      "unit": "m",
+      "basis": "planning_2023",
+      "source_asset": "S01-06",
+      "pdf_page": 7,
+      "note": "Chiều cao trung bình dự kiến tại vị trí chênh cao, không áp cho mọi đoạn kè",
+      "is_as_built_measurement": false
+    }
+  ]
+}

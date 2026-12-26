@@ -1,0 +1,227 @@
+{
+  "purpose": "Mức đủ cho dựng tham chiếu; không có tỷ lệ phần trăm giả định",
+  "zones": [
+    {
+      "id": "tong-the",
+      "zone": "Tổng thể, quan hệ các khối",
+      "evidence_assets": [
+        "S01-02",
+        "S01-03",
+        "S06-01",
+        "S06-02",
+        "S06-03"
+      ],
+      "status": "Có thể dựng khối sơ bộ",
+      "missing": "Thiếu dấu chân đo đạc và kiểm tra thay đổi cuối 2026",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "cong",
+      "zone": "Cổng chính/phụ và bãi xe",
+      "evidence_assets": [
+        "S01-02",
+        "S01-04",
+        "S06-01"
+      ],
+      "status": "Có vị trí quy hoạch, thiếu chi tiết thực tế",
+      "missing": "Ảnh chính diện cổng, mặt sau, biển tên, nhà bảo vệ, lối rẽ và kích thước cửa cổng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "khoi-hoc",
+      "zone": "Các khối phòng học/hiệu bộ",
+      "evidence_assets": [
+        "S05-02",
+        "S05-07",
+        "S05-08",
+        "S06-09",
+        "S06-10",
+        "S22-01",
+        "S22-02"
+      ],
+      "status": "Ngoại thất có nhiều góc; dựng gần đúng được",
+      "missing": "Mặt sau, mặt hông, mặt bằng từng tầng, cao độ sàn và nhịp cột",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "cau",
+      "zone": "Cầu kính, thang, hành lang",
+      "evidence_assets": [
+        "S05-06",
+        "S25-03",
+        "S26-17",
+        "S26-22",
+        "S23-02"
+      ],
+      "status": "Có hình học nhìn thấy",
+      "missing": "Đầu nối từng tầng, bề rộng, số nhịp, chiều cao lan can và bậc thang",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "lop",
+      "zone": "Lớp học mẫu",
+      "evidence_assets": [
+        "S25-05",
+        "S25-06",
+        "S25-07",
+        "S25-08"
+      ],
+      "status": "Có bộ ảnh nhiều góc",
+      "missing": "Chiều dài/rộng/cao thực, cửa ra vào, vị trí trên tầng và số phòng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "san",
+      "zone": "Sân trong, bậc cấp, cây xanh",
+      "evidence_assets": [
+        "FB-07",
+        "FB-11",
+        "FB-12",
+        "FB-13",
+        "FB-14",
+        "FB-16",
+        "S23-02",
+        "S23-03"
+      ],
+      "status": "Có góc mặt đất và góc cao",
+      "missing": "Chênh cao từng sân, kích thước ô gạch thực và vị trí cây cố định",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "the-thao",
+      "zone": "Sân bóng rổ và sân vận động",
+      "evidence_assets": [
+        "S06-03",
+        "S22-01",
+        "S22-04",
+        "S22-07",
+        "FB-09"
+      ],
+      "status": "Hình dạng tổng thể/ngoại thất có ảnh",
+      "missing": "Kích thước từng sân, khán đài, hàng rào, đường vào, cao độ và vạch sơn",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "nha-thi-dau",
+      "zone": "Nhà đa năng/bể bơi",
+      "evidence_assets": [
+        "S01-02",
+        "S06-03"
+      ],
+      "status": "Mới đủ khối/mái từ góc xa",
+      "missing": "Ảnh trong nhà, cửa, khán đài; xác nhận bể bơi đã xây/đang dùng hay còn là phương án",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "thu-vien",
+      "zone": "Thư viện/không gian đọc",
+      "evidence_assets": [
+        "S26-05",
+        "S26-12",
+        "S26-18",
+        "S26-28",
+        "S06-11",
+        "S06-12"
+      ],
+      "status": "Có ảnh lắp đặt; ảnh báo cần xác nhận loại ảnh",
+      "missing": "Hiện trạng sau bàn giao, mặt bằng, tầng và xác nhận tên phòng",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "hoi-truong",
+      "zone": "Hội trường",
+      "evidence_assets": [
+        "FB-08",
+        "S08-06",
+        "S08-08"
+      ],
+      "status": "Có góc trong và sân khấu",
+      "missing": "Lối vào, dãy ghế, phía sau, mặt bằng và xác định cấu kiện sự kiện tháo được",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "hop",
+      "zone": "Phòng họp",
+      "evidence_assets": [
+        "FB-17",
+        "S06-13",
+        "S06-14"
+      ],
+      "status": "Có góc mẫu; ảnh S06 chưa rõ chụp/phối cảnh",
+      "missing": "Tên phòng, vị trí trên tầng, kích thước; đối chiếu hình sau bàn giao",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "ktx",
+      "zone": "Ký túc xá",
+      "evidence_assets": [
+        "S09-01",
+        "S09-02",
+        "S09-04",
+        "S26-24",
+        "S26-29",
+        "S26-30"
+      ],
+      "status": "Có mẫu nội thất, loại ảnh/phòng còn chưa rõ",
+      "missing": "Ảnh thật một phòng ở hoàn chỉnh, hành lang, khu vệ sinh, bếp ăn và mặt bằng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "an",
+      "zone": "Căng tin, bếp ăn",
+      "evidence_assets": [
+        "S01-02",
+        "S06-02"
+      ],
+      "status": "Chủ yếu vị trí/quy hoạch",
+      "missing": "Hiện trạng mặt đứng, cửa vào, quầy, bàn ghế, bếp và sơ đồ khu dùng chung",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "dia-hinh",
+      "zone": "Đồi, kè và ranh giới",
+      "evidence_assets": [
+        "S01-01",
+        "S01-02",
+        "S04-03",
+        "S04-04",
+        "S10-03",
+        "S06-01",
+        "S06-02"
+      ],
+      "status": "Có ảnh cảnh quan và quy hoạch",
+      "missing": "Lưới cao độ, đường đồng mức rõ, các đoạn kè hoàn thiện và lối đi hiện trạng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "vat-lieu",
+      "zone": "Vật liệu và đồ vật",
+      "evidence_assets": [
+        "S25-01",
+        "S25-05",
+        "S26-03",
+        "S26-11",
+        "S26-19",
+        "S26-20"
+      ],
+      "status": "Có ảnh hình dáng/màu tham chiếu",
+      "missing": "Chưa có bộ texture PBR, ảnh vuông góc có thước, mẫu vật liệu có giấy phép dùng trong game",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    }
+  ]
+}

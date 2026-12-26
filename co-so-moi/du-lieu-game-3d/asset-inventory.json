@@ -1,0 +1,119 @@
+[
+  {
+    "category": "Địa hình",
+    "evidence_assets": [
+      "S01-01",
+      "S01-02",
+      "S06-01",
+      "S06-02"
+    ],
+    "objects": "Đồi rừng, taluy, kè, vỉa, mép sân",
+    "missing": "Chưa có lưới cao độ đủ cho mesh địa hình đúng tỷ lệ",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Mô-đun kiến trúc",
+    "evidence_assets": [
+      "S05-02",
+      "S05-07",
+      "S05-08",
+      "S22-01",
+      "S25-03"
+    ],
+    "objects": "Cột, dầm, sàn, lam, khung cửa, bậu, thang, lan can",
+    "missing": "Thiếu nhịp cột, cao tầng và mặt sau từng khối",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Lối đi/cầu",
+    "evidence_assets": [
+      "S05-06",
+      "S26-17",
+      "S26-22"
+    ],
+    "objects": "Khung cầu kính, cửa, tay vịn và hành lang",
+    "missing": "Thiếu tọa độ cao độ/đầu nối từng tầng",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Lớp học",
+    "evidence_assets": [
+      "S25-05",
+      "S25-06",
+      "S25-07",
+      "S25-08"
+    ],
+    "objects": "Bàn ghế, bảng/màn hình, quạt, đèn, cửa sổ",
+    "missing": "Cần đo mẫu và xác định phòng đại diện",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Thư viện/đồ gỗ",
+    "evidence_assets": [
+      "S26-05",
+      "S26-11",
+      "S26-18",
+      "S26-19",
+      "S26-20"
+    ],
+    "objects": "Quầy cong, giá sách, tủ có cánh, bản lề",
+    "missing": "Chưa có kích thước, ảnh sau bàn giao và cấp phép texture",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Cảnh quan",
+    "evidence_assets": [
+      "FB-11",
+      "FB-12",
+      "FB-14",
+      "FB-16",
+      "S22-07"
+    ],
+    "objects": "Cây, bồn, ghế, cột đèn, gạch, thùng rác",
+    "missing": "Ảnh không cho đầy đủ vị trí, chủng loại hoặc màu đã cân chuẩn",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Thể thao",
+    "evidence_assets": [
+      "S06-03",
+      "S22-01",
+      "S22-04"
+    ],
+    "objects": "Cầu môn, đường chạy, trụ bóng, vạch sân, lưới/rào",
+    "missing": "Chưa có bộ đo sân thực tế",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Biển phòng",
+    "evidence_assets": [
+      "S25-01"
+    ],
+    "objects": "Bảng tên phòng và cách phối màu/chữ",
+    "missing": "Chưa xác nhận vị trí lắp thực tế; không gán lớp mẫu là phòng 1109",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  },
+  {
+    "category": "Ký túc xá",
+    "evidence_assets": [
+      "S09-01",
+      "S09-02",
+      "S09-04",
+      "S26-24",
+      "S26-29",
+      "S26-30"
+    ],
+    "objects": "Giường, tủ, góc học tập",
+    "missing": "Chưa xác nhận ảnh S09 là chụp thật/phối cảnh và loại phòng",
+    "model_file_available": false,
+    "pbr_texture_set_available": false
+  }
+]

@@ -1,0 +1,10 @@
+﻿category,evidence_assets,objects,missing,model_file_available,pbr_texture_set_available
+"Địa hình","S01-01; S01-02; S06-01; S06-02","Đồi rừng, taluy, kè, vỉa, mép sân","Chưa có lưới cao độ đủ cho mesh địa hình đúng tỷ lệ","false","false"
+"Mô-đun kiến trúc","S05-02; S05-07; S05-08; S22-01; S25-03","Cột, dầm, sàn, lam, khung cửa, bậu, thang, lan can","Thiếu nhịp cột, cao tầng và mặt sau từng khối","false","false"
+"Lối đi/cầu","S05-06; S26-17; S26-22","Khung cầu kính, cửa, tay vịn và hành lang","Thiếu tọa độ cao độ/đầu nối từng tầng","false","false"
+"Lớp học","S25-05; S25-06; S25-07; S25-08","Bàn ghế, bảng/màn hình, quạt, đèn, cửa sổ","Cần đo mẫu và xác định phòng đại diện","false","false"
+"Thư viện/đồ gỗ","S26-05; S26-11; S26-18; S26-19; S26-20","Quầy cong, giá sách, tủ có cánh, bản lề","Chưa có kích thước, ảnh sau bàn giao và cấp phép texture","false","false"
+"Cảnh quan","FB-11; FB-12; FB-14; FB-16; S22-07","Cây, bồn, ghế, cột đèn, gạch, thùng rác","Ảnh không cho đầy đủ vị trí, chủng loại hoặc màu đã cân chuẩn","false","false"
+"Thể thao","S06-03; S22-01; S22-04","Cầu môn, đường chạy, trụ bóng, vạch sân, lưới/rào","Chưa có bộ đo sân thực tế","false","false"
+"Biển phòng","S25-01","Bảng tên phòng và cách phối màu/chữ","Chưa xác nhận vị trí lắp thực tế; không gán lớp mẫu là phòng 1109","false","false"
+"Ký túc xá","S09-01; S09-02; S09-04; S26-24; S26-29; S26-30","Giường, tủ, góc học tập","Chưa xác nhận ảnh S09 là chụp thật/phối cảnh và loại phòng","false","false"

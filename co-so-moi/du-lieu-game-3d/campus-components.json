@@ -1,0 +1,213 @@
+{
+  "source_asset": "S01-02",
+  "components": [
+    {
+      "code": "1A",
+      "name": "Cổng chính từ Đại lộ Trần Hưng Đạo",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "1B",
+      "name": "Cổng từ đường Lê Thanh",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "1C",
+      "name": "Cổng phụ từ đường Châu Úy",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "2",
+      "name": "Khối 45 lớp học",
+      "planned_floors": 5,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "3",
+      "name": "Khối lớp bộ môn",
+      "planned_floors": 5,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "4",
+      "name": "Khối hiệu bộ",
+      "planned_floors": 5,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "5",
+      "name": "Khối hội trường, câu lạc bộ",
+      "planned_floors": 2,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "6",
+      "name": "Khối thư viện – khảo thí – học đội tuyển",
+      "planned_floors": 5,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "7",
+      "name": "Vườn trường, tháp nông nghiệp",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "8",
+      "name": "KTX đội tuyển – nhà công vụ – canteen",
+      "planned_floors": 3,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "9",
+      "name": "Khu liên hợp thể thao ngoài trời",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "10",
+      "name": "Nhà thi đấu đa năng kết hợp bể bơi",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "11",
+      "name": "KTX học sinh – bếp ăn",
+      "planned_floors": 4,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Chú giải kiến trúc ghi 4 tầng, chỉ tiêu quy hoạch lô GD-PT3 cho phép tối đa 5 tầng; không coi là cùng một thông số."
+    },
+    {
+      "code": "12",
+      "name": "Sân nghi thức",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "13",
+      "name": "Sân trong",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "14",
+      "name": "Nhà kỹ thuật",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "15",
+      "name": "Bãi đỗ xe khách ngoài trời",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "16",
+      "name": "Bãi đỗ xe học sinh",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "17",
+      "name": "Hội trường – sân khấu mở",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "18",
+      "name": "Bãi đỗ xe giáo viên",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "19",
+      "name": "Đường cảnh quan",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "20",
+      "name": "Vườn rừng phía Tây Bắc",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "21",
+      "name": "Vườn rừng phía Đông Nam",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "22",
+      "name": "Đồi thông trung tâm",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "23",
+      "name": "Tháp thiên văn",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    },
+    {
+      "code": "24",
+      "name": "Cầu đi bộ",
+      "planned_floors": null,
+      "basis": "Chú giải bản vẽ S01-02 (2023)",
+      "as_built_confirmed": false,
+      "note": "Ký hiệu quy hoạch; không tự gán vào ký tự tòa nhà A/B/C ngoài thực địa."
+    }
+  ]
+}

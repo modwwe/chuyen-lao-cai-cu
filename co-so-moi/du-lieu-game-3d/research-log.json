@@ -1,0 +1,118 @@
+{
+  "retrieved_date": "2026-12-26",
+  "new_image_candidates": 45,
+  "selected_new_images": 22,
+  "excluded_new_images": [
+    {
+      "id": "S25-02",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S25-04",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S25-09",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-01",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-02",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-04",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-06",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-07",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-08",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-09",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-10",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-13",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-14",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-15",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-16",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-23",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S26-27",
+      "reason": "Góc gia công/cận cảnh lặp, vật tư, vận chuyển ít giá trị hình học; không chọn vào bộ chính"
+    },
+    {
+      "id": "S27-01",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    },
+    {
+      "id": "S27-02",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    },
+    {
+      "id": "S27-03",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    },
+    {
+      "id": "S27-04",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    },
+    {
+      "id": "S27-05",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    },
+    {
+      "id": "S27-06",
+      "reason": "Công trường/ảnh ghép hoặc phối cảnh trùng chủ đề đã có; không tăng dữ liệu hiện trạng cần dựng"
+    }
+  ],
+  "known_blockers": [
+    {
+      "item": "Bản vẽ BV THIẾT KẾ THI CÔNG BS CLC.pdf",
+      "reference": "IB2500175424-00 / PL2500079800",
+      "status": "login_required",
+      "source": "https://muasamcong.mof.gov.vn/"
+    },
+    {
+      "item": "Bài STEM của trường Bách khoa Yên Bái, hai địa điểm",
+      "status": "not_collected",
+      "reason": "Nguồn không truy cập được với xác minh chứng chỉ; không dùng ảnh chưa xác định đúng cơ sở."
+    }
+  ],
+  "not_performed": [
+    "Không liên hệ CLB, nhà trường hoặc đơn vị thiết kế thay người dùng",
+    "Không tải video TikTok có nhạc nền",
+    "Không thu thập thông tin cá nhân/tin nhắn/bình luận",
+    "Không khẳng định đã có mặt bằng hoặc mô hình hoàn công"
+  ]
+}

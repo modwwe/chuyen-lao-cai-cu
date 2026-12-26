@@ -1,0 +1,226 @@
+{
+  "rows": [
+    {
+      "id": "tong-the",
+      "phase": "01 · Khuôn viên",
+      "title": "Khối toàn trường",
+      "task": "Đặt tờ S01-02 dưới mô hình. Hiệu chỉnh theo thước 0–60 m, giữ đúng hướng Bắc. Vẽ đường bao các khối học, sân và nhà thể thao, rồi đối chiếu ba góc trên cao.",
+      "test": "Có thể nhận ra vị trí tương đối của các khối và khoảng trống từ hai góc khác nhau.",
+      "limit": "Tách các khối chỉ xuất hiện trên quy hoạch sang lớp riêng.",
+      "refs": [
+        "S01-02",
+        "S01-03",
+        "S06-01",
+        "S06-02",
+        "S06-03"
+      ]
+    },
+    {
+      "id": "dia-hinh",
+      "phase": "01 · Khuôn viên",
+      "title": "Địa hình và kè",
+      "task": "Dựng riêng các mặt sân, sườn đồi và dải kè. Dùng ảnh công trường để hiểu độ dốc và kiểm tra lại bằng ảnh trên cao.",
+      "test": "Đường chân đồi và mép sân không xuyên qua khối nhà.",
+      "limit": "Giữ độ dốc ở dạng chỉnh được. Không dùng cao độ trung bình làm cao độ mọi sân.",
+      "refs": [
+        "S01-01",
+        "S01-02",
+        "S04-03",
+        "S04-04",
+        "S10-03",
+        "S06-01",
+        "S06-02"
+      ]
+    },
+    {
+      "id": "khoi-hoc",
+      "phase": "01 · Khuôn viên",
+      "title": "Mặt ngoài khối học",
+      "task": "Dựng một nhịp cột, cửa và ban công. Lặp thử trên một mặt nhà, rồi kiểm tra đầu hồi và tầng trệt.",
+      "test": "So sánh ảnh chính diện và góc chéo. Các trục cửa và khoảng mở phải khớp về nhịp.",
+      "limit": "Để trống các mặt khuất. Chưa gán tên khối theo chữ cái.",
+      "refs": [
+        "S05-02",
+        "S05-07",
+        "S05-08",
+        "S06-09",
+        "S06-10",
+        "S22-01",
+        "S22-02"
+      ]
+    },
+    {
+      "id": "san",
+      "phase": "01 · Khuôn viên",
+      "title": "Sân trong",
+      "task": "Chặn hình các bậc, mép lát, bồn cây và cụm cây lớn. Đặt máy ảnh ngang tầm người để kiểm tra.",
+      "test": "Đường mép lát và chân cột gặp nhau đúng vị trí tương đối trong hai ảnh.",
+      "limit": "Chưa chốt số bậc và cao độ từng đoạn.",
+      "refs": [
+        "FB-07",
+        "FB-11",
+        "FB-12",
+        "FB-13",
+        "FB-14",
+        "FB-16",
+        "S23-02",
+        "S23-03"
+      ]
+    },
+    {
+      "id": "cau",
+      "phase": "01 · Khuôn viên",
+      "title": "Cầu kính và hành lang",
+      "task": "Tạo ba mô-đun riêng cho cầu kính, hành lang có lam và tầng trệt. Chỉ dựng đoạn thang nhìn thấy.",
+      "test": "Từ góc nhìn trên cầu và hành lang, kiểm tra nhịp khung kính, cột và khoảng mở.",
+      "limit": "Chưa nối các đầu cầu với phòng hay tầng cụ thể.",
+      "refs": [
+        "S05-06",
+        "S25-03",
+        "S26-17",
+        "S26-22",
+        "S23-02"
+      ]
+    },
+    {
+      "id": "lop",
+      "phase": "02 · Mẫu chi tiết",
+      "title": "Một lớp học mẫu",
+      "task": "Dựng vỏ phòng, mảng cửa đen, bảng xanh và màn hình. Thêm bàn giáo viên, một bộ bàn ghế lặp và quạt trần.",
+      "test": "Đối chiếu lần lượt góc về bảng và góc nhìn ra cửa sổ. Dùng cùng một bố trí cho cả hai góc.",
+      "limit": "Chưa gán phòng 1109 hoặc nhân bản cho toàn trường.",
+      "refs": [
+        "S25-05",
+        "S25-06",
+        "S25-07",
+        "S25-08"
+      ]
+    },
+    {
+      "id": "vat-lieu",
+      "phase": "02 · Mẫu chi tiết",
+      "title": "Đồ vật dùng lại",
+      "task": "Tạo bàn khung kim loại, tủ ô mở và tủ cánh gỗ. Tách vật liệu gỗ, kim loại, kính và sơn. Tự tạo bề mặt thay vì dán ảnh gốc.",
+      "test": "Đổi kích thước tủ mà vẫn giữ được nhịp chia ô. Bàn ghế có thể dùng lại trong lớp mẫu.",
+      "limit": "Biển tên chụp tại xưởng chỉ dùng để xem kiểu dáng.",
+      "refs": [
+        "S25-01",
+        "S25-05",
+        "S26-03",
+        "S26-11",
+        "S26-19",
+        "S26-20"
+      ]
+    },
+    {
+      "id": "the-thao",
+      "phase": "02 · Mẫu chi tiết",
+      "title": "Sân thể thao",
+      "task": "Định vị sân từ trên cao. Dựng mặt sân, vạch và trụ rổ nhìn thấy trong ảnh Wolves. Dùng TT01 khoảng giây 25 để kiểm tra nền xa.",
+      "test": "So sánh hướng sân và khối nhà phía sau với góc chụp cạnh sân.",
+      "limit": "Chưa áp kích thước sân tiêu chuẩn làm số đo thực tế.",
+      "refs": [
+        "S06-03",
+        "S22-01",
+        "S22-04",
+        "S22-07",
+        "FB-09"
+      ]
+    },
+    {
+      "id": "thu-vien",
+      "phase": "03 · Một phần nội thất",
+      "title": "Góc đọc và quầy thư viện",
+      "task": "Dựng thử quầy cong màu cam, kệ cao, tủ chia ô và dải cửa kính từ ảnh lắp đặt.",
+      "test": "So đường cong quầy và tỷ lệ cao thấp giữa kệ và cửa.",
+      "limit": "Đây là cảnh lắp đặt. Chưa suy ra bố trí cuối cùng hoặc toàn bộ mặt bằng.",
+      "refs": [
+        "S26-05",
+        "S26-12",
+        "S26-18",
+        "S26-28"
+      ]
+    },
+    {
+      "id": "hoi-truong",
+      "phase": "03 · Một phần nội thất",
+      "title": "Góc sân khấu hội trường",
+      "task": "Lấy FB-08 làm góc chính. Tách khung sân khấu và vùng ghế khỏi phông trang trí sự kiện.",
+      "test": "Kiểm tra từ phía khán giả. Khung sân khấu vẫn nhận diện được khi ẩn trang trí.",
+      "limit": "Không suy ra số ghế hoặc chiều sâu phòng từ một ảnh.",
+      "refs": [
+        "FB-08",
+        "S08-06",
+        "S08-08"
+      ]
+    }
+  ],
+  "hold": [
+    {
+      "id": "cong",
+      "zone": "Cổng chính/phụ và bãi xe",
+      "evidence_assets": [
+        "S01-02",
+        "S01-04",
+        "S06-01"
+      ],
+      "status": "Có vị trí quy hoạch, thiếu chi tiết thực tế",
+      "missing": "Ảnh chính diện cổng, mặt sau, biển tên, nhà bảo vệ, lối rẽ và kích thước cửa cổng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "nha-thi-dau",
+      "zone": "Nhà đa năng/bể bơi",
+      "evidence_assets": [
+        "S01-02",
+        "S06-03"
+      ],
+      "status": "Mới đủ khối/mái từ góc xa",
+      "missing": "Ảnh trong nhà, cửa, khán đài; xác nhận bể bơi đã xây/đang dùng hay còn là phương án",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "hop",
+      "zone": "Phòng họp",
+      "evidence_assets": [
+        "FB-17",
+        "S06-13",
+        "S06-14"
+      ],
+      "status": "Có góc mẫu; ảnh S06 chưa rõ chụp/phối cảnh",
+      "missing": "Tên phòng, vị trí trên tầng, kích thước; đối chiếu hình sau bàn giao",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "ktx",
+      "zone": "Ký túc xá",
+      "evidence_assets": [
+        "S09-01",
+        "S09-02",
+        "S09-04",
+        "S26-24",
+        "S26-29",
+        "S26-30"
+      ],
+      "status": "Có mẫu nội thất, loại ảnh/phòng còn chưa rõ",
+      "missing": "Ảnh thật một phòng ở hoàn chỉnh, hành lang, khu vệ sinh, bếp ăn và mặt bằng",
+      "priority": "P0",
+      "exact_reconstruction_ready": false
+    },
+    {
+      "id": "an",
+      "zone": "Căng tin, bếp ăn",
+      "evidence_assets": [
+        "S01-02",
+        "S06-02"
+      ],
+      "status": "Chủ yếu vị trí/quy hoạch",
+      "missing": "Hiện trạng mặt đứng, cửa vào, quầy, bàn ghế, bếp và sơ đồ khu dùng chung",
+      "priority": "P1",
+      "exact_reconstruction_ready": false
+    }
+  ]
+}
