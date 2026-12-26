@@ -852,10 +852,12 @@
       "bytes": 285255,
       "sha256": "038099d99b7c7bc204a04605f4c905e16d719649eae42e22c8eb60ce354cfef0",
       "download_status": "saved",
-      "width": 3984,
-      "height": 2552,
+      "width": 2000,
+      "height": 1281,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3984,
+      "source_reported_height": 2552
     },
     {
       "source_id": "S08",
@@ -874,10 +876,12 @@
       "bytes": 181725,
       "sha256": "3376726f8a88fc19a8c5b720084cd44a328b5a027f4e35a1c34c348726ed6894",
       "download_status": "saved",
-      "width": 3716,
-      "height": 2500,
+      "width": 2000,
+      "height": 1346,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3716,
+      "source_reported_height": 2500
     },
     {
       "source_id": "S08",
@@ -896,10 +900,12 @@
       "bytes": 218366,
       "sha256": "272688e47a70d33c701fb12ef5f789881c0d31b7da0442281d38673c763e802b",
       "download_status": "saved",
-      "width": 3148,
-      "height": 2156,
+      "width": 2000,
+      "height": 1370,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3148,
+      "source_reported_height": 2156
     },
     {
       "source_id": "S08",
@@ -918,10 +924,12 @@
       "bytes": 122775,
       "sha256": "8fb2dddf3e79128bf823a6a6e273d216091dee4365bf3142dc362973ce863a74",
       "download_status": "saved",
-      "width": 3928,
-      "height": 2452,
+      "width": 2000,
+      "height": 1248,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3928,
+      "source_reported_height": 2452
     },
     {
       "source_id": "S08",
@@ -940,10 +948,12 @@
       "bytes": 168696,
       "sha256": "90bc553e7d92c0418d98e89b48e9ec2c01a8450faffc50e2c6cc7ff3d74d7a5f",
       "download_status": "saved",
-      "width": 3324,
-      "height": 2152,
+      "width": 2000,
+      "height": 1295,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3324,
+      "source_reported_height": 2152
     },
     {
       "source_id": "S08",
@@ -984,10 +994,12 @@
       "bytes": 125154,
       "sha256": "0cd8c0c7652d3b682739c0d5c714ffd53047c1378775c11ef10a43607ef0c2a1",
       "download_status": "saved",
-      "width": 2684,
-      "height": 1796,
+      "width": 2000,
+      "height": 1338,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 2684,
+      "source_reported_height": 1796
     },
     {
       "source_id": "S08",
@@ -1006,10 +1018,12 @@
       "bytes": 239027,
       "sha256": "0bf0f211eacc095f8719bfdbe46caa83930390a30aa6f54a1617a7c46daa5963",
       "download_status": "saved",
-      "width": 2501,
-      "height": 1407,
+      "width": 2000,
+      "height": 1125,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 2501,
+      "source_reported_height": 1407
     },
     {
       "source_id": "S08",
@@ -1028,10 +1042,12 @@
       "bytes": 233872,
       "sha256": "3ba3ec4709604ec0bf335a7a9f00c0588fc0a685c812ae15bef108add37f8fd6",
       "download_status": "saved",
-      "width": 2068,
-      "height": 1316,
+      "width": 2000,
+      "height": 1273,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 2068,
+      "source_reported_height": 1316
     },
     {
       "source_id": "S08",
@@ -1072,10 +1088,12 @@
       "bytes": 333468,
       "sha256": "f7f0cd325de0c5b56afcf993add47944191238452eaf3bbf4cd6e3ceffff8dfe",
       "download_status": "saved",
-      "width": 3420,
-      "height": 2392,
+      "width": 2000,
+      "height": 1399,
       "date_basis": "Ngày của tài liệu hoặc bài đăng nguồn; không mặc định là ngày chụp.",
-      "verification": "source_identified"
+      "verification": "source_identified",
+      "source_reported_width": 3420,
+      "source_reported_height": 2392
     },
     {
       "source_id": "S09",
