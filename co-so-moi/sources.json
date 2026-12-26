@@ -1,0 +1,242 @@
+[
+  {
+    "id": "S01",
+    "date": "2023-10-26",
+    "title": "Quy hoạch chi tiết xây dựng trường THPT Chuyên Lào Cai",
+    "publisher": "Cổng thông tin quy hoạch Bộ Xây dựng",
+    "url": "https://quyhoach.xaydung.gov.vn/vn/quy-hoach/15012/quy-hoach-chi-tiet-xay-dung-truong-thpt-chuyen-lao-cai.aspx",
+    "group": "01-quy-hoach",
+    "access_status": "ok",
+    "notes": "Trang HTML và tệp được tải bằng PowerShell; 5 ảnh lớn lấy từ thuộc tính tagimg của nút mở ảnh, có tiền tố l, không phải bản xem trước.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S02",
+    "date": "2023-05-07",
+    "title": "Thi tuyển phương án kiến trúc xây dựng mới",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/thi-tuyen-phuong-an-kien-truc-xay-dung-moi-truong-thpt-chuyen-lao-cai-post368133.html",
+    "group": "02-thiet-ke",
+    "only": [],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S03",
+    "date": "2023-11-10",
+    "title": "Lựa chọn phương án HA323 – Ngôi nhà tri thức",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/lua-chon-phuong-an-thiet-ke-kien-truc-xay-dung-moi-truong-thpt-chuyen-lao-cai-post375799.html",
+    "group": "02-thiet-ke",
+    "only": [
+      1
+    ],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S04",
+    "date": "2024-06-03",
+    "title": "Bảo vệ cây xanh khi thi công dự án hạ tầng",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/bao-ve-cay-xanh-khi-thi-cong-du-an-ha-tang-post384917.html",
+    "group": "03-thi-cong-2024",
+    "only": [
+      3,
+      4
+    ],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S05",
+    "date": "2025-06-08",
+    "title": "Ngôi trường trong mơ đang dần hoàn thiện",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/anh-ngoi-truong-trong-mo-cua-hoc-sinh-lao-cai-dang-dan-hoan-thien-post403052.html",
+    "group": "04-hoan-thien-2025",
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S06",
+    "date": "2025-07-23",
+    "title": "Toàn cảnh trước ngày khánh thành",
+    "publisher": "Báo Xây dựng",
+    "url": "https://baoxaydung.vn/toan-canh-truong-chuyen-lao-cai-voi-von-dau-tu-350-ty-dong-truoc-ngay-khanh-thanh-19225072319490376.htm",
+    "group": "04-hoan-thien-2025",
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S07",
+    "date": "2025-09-04",
+    "title": "Khát vọng chắp cánh từ ngôi trường mới",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/khat-vong-chap-canh-tu-ngoi-truong-moi-post881265.html",
+    "group": "05-dua-vao-su-dung",
+    "only": [
+      3,
+      4,
+      5
+    ],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S08",
+    "date": "2025-09-05",
+    "title": "Khai giảng và khánh thành công trình trường mới",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/chu-tich-ubnd-tinh-tran-huy-tuan-du-khai-giang-nam-hoc-moi-va-khanh-thanh-cong-trinh-truong-thpt-chuyen-lao-cai-post881337.html",
+    "group": "05-dua-vao-su-dung",
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S09",
+    "date": null,
+    "title": "Ký túc xá học sinh – Trường THPT Chuyên Lào Cai",
+    "publisher": "NiceLife (đơn vị tự giới thiệu thi công)",
+    "url": "https://noithatnicelife.vn/noi-that-ky-tuc-xa-chuyen-lao-cai",
+    "group": "06-noi-that",
+    "only": [
+      1,
+      2,
+      4
+    ],
+    "access_status": "ok",
+    "notes": "Nguồn do nhà cung cấp tự công bố. Chưa đối chiếu hồ sơ nghiệm thu; không dùng làm bằng chứng cho sức chứa phòng.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S10",
+    "date": "2025-11-21",
+    "title": "Tiến độ kè chống sạt lở, có hạng mục phía sau trường",
+    "publisher": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/phuong-cam-duong-day-nhanh-tien-do-cac-du-an-ke-chong-sat-lo-post887277.html",
+    "group": "07-ha-tang-bo-sung",
+    "only": [
+      3
+    ],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S11",
+    "date": "2025-07-11",
+    "title": "Ảnh tiến độ Trường THPT Chuyên Lào Cai",
+    "publisher": "TTXVN – Quốc Khánh",
+    "url": "https://vnanet.vn/vi/anh/anh-thoi-su-trong-nuoc-1014/truong-thpt-chuyen-lao-cai-se-duoc-dua-vao-su-dung-trong-nam-hoc-2025-2026-8142993.html",
+    "group": "tham-khao",
+    "only": [],
+    "access_status": "ok",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S12",
+    "date": "2023-12-05",
+    "title": "Kế hoạch lựa chọn nhà thầu PL2300243162-00",
+    "publisher": "DauThau.info",
+    "url": "https://dauthau.asia/kehoach/luachon-nhathau/xay-dung-moi-truong-thpt-chuyen-lao-cai-1344577.html",
+    "group": "tham-khao",
+    "only": [],
+    "access_status": "link_only",
+    "notes": "Đã xác định qua tìm kiếm web. Trang tải tự động trả 403; chưa lấy hồ sơ thiết kế thi công.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S13",
+    "title": "Club Fair tại trường mới",
+    "url": "https://www.facebook.com/clbvlclc/posts/pfbid02kNg6V5MwedFx5AyKt6g5XmTtFNri3qqGNpk8x9TEUSsUrmmAM7oyfkCvfrDeQiY9l",
+    "date": "2026-12-08",
+    "publisher": "CLC LEAD CLUB – Facebook",
+    "access_status": "ok",
+    "notes": "Đã xem trình xem ảnh lớn và trạng thái công khai.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S14",
+    "title": "Club Fair ở khuôn viên trường",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02b45rAdnSP7n2YSpNoNXjTJ3g83DU7ftif7UhpKB2bRnV5uDe5MebUeSKGubSZ56Kl&id=61587735290231",
+    "date": "2026-12-06",
+    "publisher": "Trường THPT Chuyên Lào Cai – Facebook",
+    "access_status": "ok",
+    "notes": "Trang tự giới thiệu là page chính thức từ tháng 2/2026, địa chỉ Km3 Đại lộ Trần Hưng Đạo, Cam Đường.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S15",
+    "title": "Hội văn nghệ 20/11 – góc hội trường",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VxtdMHGtGXGiiJjoAWK33ei5MZJnr5msEpcSN7PL3PD6n74rBYLjR5LdPR83r2pNl&id=61587735290231",
+    "date": "2026-11-21",
+    "publisher": "Trường THPT Chuyên Lào Cai – Facebook",
+    "access_status": "ok",
+    "notes": "Ngày đăng là 21/11; sự kiện trên phông sân khấu ghi 20/11/2026.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S16",
+    "title": "Hoạt động Chủ nhật xanh, sạch tại trường",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02d8sUz2AGzq8H9nBjQdhB3cnch3YWzdNprdvbVzHJna6aHHW4DhXzbP7Z5ChuS2zkl&id=61587735290231",
+    "date": "2026-12-20",
+    "publisher": "Trường THPT Chuyên Lào Cai – Facebook",
+    "access_status": "ok",
+    "notes": "Ảnh lớn trong cùng bài; chọn các góc thể hiện sân, nhà, đường nội bộ và cây xanh.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "S17",
+    "title": "Không gian hội họp của trường",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bJq3kTDGyqxUSxLaEs3QUcwyffystoKUhi9P9SNGqeq4ij2VoRCYtHnPB5YmvXjrl&id=61587735290231",
+    "date": "2026-10-10",
+    "publisher": "Trường THPT Chuyên Lào Cai – Facebook",
+    "access_status": "ok",
+    "notes": "Chưa gán tên phòng cụ thể vì ảnh không đủ căn cứ xác định.",
+    "retrieved_date": "2026-12-26"
+  },
+  {
+    "id": "TT01",
+    "title": "Flycam khuôn viên và sân thể thao cơ sở mới",
+    "publisher": "TikTok – @thanhhai.laocai",
+    "url": "https://www.tiktok.com/@thanhhai.laocai/video/7646470190842055952",
+    "date": null,
+    "date_display": "6-1",
+    "access_status": "viewed_directly_link_only",
+    "retrieved_date": "2026-12-26",
+    "notes": "Khoảng 00:25 thấy sân thể thao, nhà thi đấu và cảnh quan xung quanh; khớp quần thể cơ sở mới."
+  },
+  {
+    "id": "TT02",
+    "title": "Review cơ sở vật chất trường mới",
+    "publisher": "TikTok – @laocaiso",
+    "url": "https://www.tiktok.com/@laocaiso/video/7682707614853123348",
+    "date": null,
+    "date_display": "9-7",
+    "access_status": "viewed_directly_link_only",
+    "retrieved_date": "2026-12-26",
+    "notes": "Đã thấy mặt đứng cam trắng, đường nội bộ và một cảnh nội thất có bàn ghế, kệ."
+  },
+  {
+    "id": "TT03",
+    "title": "Bản tin dự án đạt 70% khối lượng",
+    "publisher": "TikTok – @truyenhinhlaocai",
+    "url": "https://www.tiktok.com/@truyenhinhlaocai/video/7455955550069607701",
+    "date": "2025-01-04",
+    "date_display": "2025-1-4",
+    "access_status": "viewed_directly_link_only",
+    "retrieved_date": "2026-12-26",
+    "notes": "Khoảng 00:14 có cảnh trên cao công trường, trên hình có nhãn tư liệu; không dùng ngày đăng làm ngày quay."
+  },
+  {
+    "id": "TT04",
+    "title": "Diện mạo trường chuyên đang hoàn thiện",
+    "publisher": "TikTok – @baolaocai.vn",
+    "url": "https://www.tiktok.com/@baolaocai.vn/video/7498732764598930706",
+    "date": "2025-04-29",
+    "date_display": "2025-4-29",
+    "access_status": "viewed_directly_link_only",
+    "retrieved_date": "2026-12-26",
+    "notes": "Khoảng 00:02 thấy flycam dọc các khối nhà và đường nội bộ trong giai đoạn thi công."
+  }
+]
