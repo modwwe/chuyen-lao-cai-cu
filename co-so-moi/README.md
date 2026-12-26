@@ -1,5 +1,14 @@
 # Chuyên Lào Cai · Cơ sở mới
 
+## Tư liệu game 3D · 26/12/2026
+
+- [Tải gói 10 phần dựng thử](https://github.com/modwwe/chuyen-lao-cai-cu/raw/refs/heads/main/co-so-moi/du-lieu-game-3d/CLC-Lam-Ngay.zip) · [Bảng công việc](du-lieu-game-3d/cong-viec.csv). Gồm 47 hình thu nhỏ và tổng mặt bằng cỡ gốc.
+- [Bộ tổng hợp 97 hình và 1 PDF](https://github.com/modwwe/chuyen-lao-cai-cu/releases/tag/du-lieu-game-3d-2026-12-26) · [Tài liệu](du-lieu-game-3d/README.md) · [Phần còn thiếu](du-lieu-game-3d/coverage.csv). Có 22 ảnh mới và 4 liên kết TikTok.
+
+Giải nén từng gói và mở **index.html**. Có thể dựng khối sơ bộ và một số góc nội thất. Chưa có số đo hoàn công từng tầng.
+
+## Các đợt trước
+
 
 **Bổ sung 02 · 26/12/2026:** [13 ảnh từ Wolves, CLC Multimedia và HALA](bo-sung-02/README.md), kèm bảng nguồn và mã kiểm tra. [Đầu mối bản vẽ thi công chi tiết](bo-sung-02/BAN-VE-CHI-TIET.md) đã xác định tên tệp; tải bản vẽ vẫn yêu cầu đăng nhập. Tổng hai đợt: **75 ảnh + 1 PDF**, trong đó 24 ảnh Facebook; 4 liên kết video. ZIP dưới đây là **đợt đầu**, chưa gồm bộ bổ sung này.
 
