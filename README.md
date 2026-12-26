@@ -1,3 +1,5 @@
+> **Bổ sung cơ sở mới (26/12/2026):** [Bản vẽ, ảnh thực tế, Facebook và video toàn cảnh TikTok](co-so-moi/README.md) · [Tải bộ dữ liệu đầy đủ](https://github.com/modwwe/chuyen-lao-cai-cu/releases/tag/co-so-moi-2026-12-26).
+
 # Chuyên Lào Cai • Cơ sở Bắc Cường
 
 Kho tư liệu về trường cũ trên đường Phan Kế Bính, phường Bắc Cường, TP Lào Cai. Ảnh, video và tour được dẫn về nguồn gốc, chưa lưu bản ngoại tuyến.
