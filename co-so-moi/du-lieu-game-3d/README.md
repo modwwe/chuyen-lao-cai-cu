@@ -1,6 +1,12 @@
 # Chuyên Lào Cai mới · Bộ tham chiếu dựng game 3D
 
-**Phạm vi người dùng chọn: toàn khuôn viên, kèm nội thất các khu chính.** Tổng hợp 26/12/2026; chưa bắt đầu dựng game.
+**Toàn khuôn viên và nội thất các khu chính**
+
+**Cập nhật 28/12/2026** · [Xem ảnh thư viện và mốc hai clip về đường dốc, hành lang](TU-LIEU-BO-SUNG-v02.md) · [Tải gói bổ sung](CLC-Bo-Sung-v02.zip)
+
+Hai gói có tổng cộng **111 hình, 1 PDF và 6 liên kết video**. Gói mới gồm 13 ảnh nội thất, 1 ảnh vận chuyển và ghi chú 2 clip. Cả hai gói đều có trang xem ảnh ngoại tuyến riêng.
+
+## Bộ gốc ngày 26/12/2026
 
 **[Tải bộ tổng hợp hoàn chỉnh – ZIP](https://github.com/modwwe/chuyen-lao-cai-cu/releases/download/du-lieu-game-3d-2026-12-26/CLC-3D-Reference-2026-12-26.zip)** · [Bản phát hành](https://github.com/modwwe/chuyen-lao-cai-cu/releases/tag/du-lieu-game-3d-2026-12-26)
 
