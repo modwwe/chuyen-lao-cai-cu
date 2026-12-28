@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TT05",
+    "creator": "queenoftears_1308",
+    "title": "Đường đến trường trong sương",
+    "url": "https://www.tiktok.com/@queenoftears_1308/video/7711721226317712641",
+    "duration_seconds": 25.89,
+    "observed": [
+      [
+        "00:00–00:07",
+        "Đoạn lên dốc uốn quanh sườn, tim đường đứt quãng, vỉa hè, cây chống cọc và đèn."
+      ],
+      [
+        "00:08–00:10",
+        "Mũi tên chia hai hướng và vạch qua đường trước điểm rẽ phải. Nhận ra mái cong phía sau điểm rẽ."
+      ],
+      [
+        "00:13–00:18",
+        "Tiếp tục dốc, vỉa lát sáng phía đồi."
+      ],
+      [
+        "00:18–00:23",
+        "Đường chia nhánh tại đầu vỉa cong. Người đi xe rẽ trái qua vạch trắng."
+      ],
+      [
+        "00:24–00:25",
+        "Bên dưới mái cong, lan can, khoảng sân lát gạch và cầu kính ở xa."
+      ]
+    ],
+    "limits": "Sương mù và góc quay hạn chế tầm nhìn. Ghép với S06-01 và S06-02 để suy hướng Châu Úy, không có GPS hoặc cao độ thực đo.",
+    "retrieved_date": "2026-12-28",
+    "verification": "viewed_directly",
+    "video_file": null,
+    "soundtrack": null
+  },
+  {
+    "id": "TT06",
+    "creator": "kiara.yuhe",
+    "title": "Góc sân trong khu lớp học",
+    "url": "https://www.tiktok.com/@kiara.yuhe/video/7612264891855932692",
+    "duration_seconds": 142.66,
+    "observed": [
+      [
+        "00:00–00:15",
+        "Hai bên sân có ô trắng nằm trong dải tường cam. Hành lang ngang phía sau, thang có chiếu nghỉ nhô ra ở trái."
+      ],
+      [
+        "00:27, 00:42, 01:01",
+        "Khung cửa ngang chia ô và lam thông gió tối màu ở một đầu."
+      ],
+      [
+        "01:42, 02:04, 02:19",
+        "Các chiếu nghỉ có cờ, dầm hành lang trắng và dải thoáng sát mái."
+      ]
+    ],
+    "limits": "Các mốc kiểm tra cho cùng một khoảng sân. Đối chiếu S06-10, chưa khẳng định tên hai tòa hay vị trí tầng đặt máy.",
+    "retrieved_date": "2026-12-28",
+    "verification": "viewed_directly",
+    "video_file": null,
+    "soundtrack": null
+  }
+]
